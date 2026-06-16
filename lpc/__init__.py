@@ -1,0 +1,1 @@
+"""LilyPondConverter pipeline package."""

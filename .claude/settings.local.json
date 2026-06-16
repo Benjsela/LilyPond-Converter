@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 pipeline.py convert input/sample.musicxml)",
+      "Bash(python3 pipeline.py render work/sample.ly)",
+      "Bash(python3 pipeline.py --help)",
+      "Bash(python3 pipeline.py cleanup work/sample.ly)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(java -version)",
+      "Bash(brew info *)",
+      "Read(//Applications/**)",
+      "Read(//Users/benjamin/Applications/**)",
+      "Bash(python3 pipeline.py omr output/sample.png)"
+    ]
+  }
+}
